@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Choose how to split the file:"
+        android:textSize="16sp"
+        android:layout_marginBottom="16dp"/>
+
+    <RadioGroup
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp">
+
+        <RadioButton
+            android:id="@+id/splitBySizeRadio"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Split by file size"
+            android:checked="true"/>
+
+        <RadioButton
+            android:id="@+id/splitByTimeRadio"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Split by duration"/>
+
+    </RadioGroup>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Split size/duration:"
+        android:textSize="14sp"
+        android:layout_marginBottom="8dp"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <EditText
+            android:id="@+id/splitSizeEdit"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:hint="Enter size"
+            android:inputType="number"
+            android:layout_marginEnd="8dp"/>
+
+        <Spinner
+            android:id="@+id/splitUnitSpinner"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:minWidth="100dp"/>
+
+    </LinearLayout>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Example: 100 MB or 10 Minutes"
+        android:textSize="12sp"
+        android:textStyle="italic"
+        android:layout_marginTop="8dp"/>
+
+</LinearLayout>

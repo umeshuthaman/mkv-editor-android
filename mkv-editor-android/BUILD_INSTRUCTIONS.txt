@@ -1,0 +1,56 @@
+===========================================
+MKV EDITOR FOR ANDROID - BUILD INSTRUCTIONS
+===========================================
+
+QUICK START (Using Android Studio):
+-----------------------------------
+1. Install Android Studio from https://developer.android.com/studio
+2. Open Android Studio
+3. Click "Open" and select this folder (mkv-editor-android)
+4. Wait for Gradle sync to complete
+5. Click Build → Build Bundle(s) / APK(s) → Build APK(s)
+6. Find your APK in: app/build/outputs/apk/debug/app-debug.apk
+
+COMMAND LINE BUILD (Without Android Studio):
+--------------------------------------------
+1. Install JDK 17+
+2. Download Android SDK Command Line Tools
+3. Set ANDROID_HOME environment variable
+4. Run: ./gradlew assembleDebug
+
+WHAT YOU GET:
+-------------
+✓ Split MKV files by size (MB/GB)
+✓ Split MKV files by time (minutes/seconds)
+✓ Set default audio track
+✓ Set default subtitle track
+✓ View all file information and tracks
+
+FEATURES:
+---------
+- Works with standard MKV files
+- No internet required
+- All processing on device
+- No data collection
+- Free and open source
+
+REQUIREMENTS:
+-------------
+- Android 7.0 (API 24) or higher
+- Storage permission
+- Enough free space for output files
+
+LIMITATIONS:
+------------
+This is a simplified MKV editor focused on mobile use.
+For advanced features (remuxing, multiple tracks, chapters),
+use the desktop MKVToolNix suite.
+
+NOTE:
+-----
+This app implements basic MKV parsing and editing.
+It handles most standard MKV files but may not support
+all advanced features or edge cases.
+
+For support with building, see README.md
+
